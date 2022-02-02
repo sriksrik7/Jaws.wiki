@@ -45,4 +45,5 @@ TBD -  Need to mention how it will be tracked and monitored.
 
 ## Assumptions 
 We are able to get a hold of recent shark data available.
+
 We are going to be able to leverage the data from free tier cloud platform/Services 
