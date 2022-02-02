@@ -19,7 +19,7 @@ Following are the roles for project Jaws:
 
 Team collaboration meetings are planned every week on Wednesday at 6:30 PM via zoom meetings.
 These meetings are used for brainstorming, pair-programming, debugging, prototyping, peer reviews, etc.
-Apart from this we also have a group chat where we give regular updates
+Apart from this we also have a group chat where we give regular updates.
 Weekly status meetings are planned at a different time as per section **_Status meetings_**
 
 ### Issues meetings
@@ -38,7 +38,7 @@ TBD
 
 ## Risks
 Following are the risks identified for this project:
-
+Data collection from the source 
 TBD -  Need to mention how it will be tracked and monitored.
 
 ## Assumptions 
