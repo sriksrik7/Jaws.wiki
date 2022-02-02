@@ -17,8 +17,9 @@ Following are the roles for project Jaws:
 
 ### Working team meetings
 
-Team collaboration meetings are planned every week on Sunday at 4:30 PM via zoom meetings.
+Team collaboration meetings are planned every week on Wednesday at 6:30 PM via zoom meetings.
 These meetings are used for brainstorming, pair-programming, debugging, prototyping, peer reviews, etc.
+Apart from this we also have a group chat where we give regular updates
 Weekly status meetings are planned at a different time as per section **_Status meetings_**
 
 ### Issues meetings
