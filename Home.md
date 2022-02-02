@@ -38,8 +38,8 @@ TBD
 
 ## Risks
 Following are the risks identified for this project:
-Data collection from the source 
+Data collection from the source and citation
 TBD -  Need to mention how it will be tracked and monitored.
 
 ## Assumptions 
-TBD
+We are able to get a hold of recent shark data available.
