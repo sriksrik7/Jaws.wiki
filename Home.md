@@ -6,9 +6,9 @@ This project monitors the shark tracking database and alerts a user based on the
 Following are the roles for project Jaws:
 - Project Lead: Emay
 - Project Manager: Emay
-- Development: Srikanth & Timothy
-- Architect: Timothy
-- DevOps lead: Timothy
+- Development: Srikanth & Tim
+- Architect: Tim
+- DevOps lead: Tim
 - Test Lead: Anish
 - UX Designer: Anish
 - Requirements Engineer: Emay & Srikanth
