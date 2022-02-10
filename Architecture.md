@@ -26,9 +26,8 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 ## Level 2 - Container view
 ![Level2Container](images/Level2_Container.png "Level2Container")
 ## Level 3 - Container view
-![Level3Container](images/Level3Context.jpg "Level3Container")
-[[/images/Level3Context.jpg|ALT TEXT]]
 <img src="images/Level3Context.jpg">
+
 # Non-functional requirements
 ## Performance Requirements
 1. The system shall allow 100 simultaneous users.
