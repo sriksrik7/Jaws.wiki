@@ -21,9 +21,12 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 
 # Solution Design
 
-## High-level Context view
-
-## Container view
+## System Context view
+![SystemContext](images/SystemContext.png "SystemContext")
+## Level 2 - Container view
+![Level2Container](images/Level2_Container.png "Level2Container")
+## Level 3 - Container view
+![Level3Container](images/Level3Context.jpg "Level3Container")
 
 # Non-functional requirements
 ## Performance Requirements
@@ -43,7 +46,7 @@ Our solution will allow users to subscribe to alerts of their choosing through a
  
 ## Standards compliance
 1. The system shall display the shark information graphically.
-2. The system shall follow safety standards defined by the health management system. The system shall use end to end encryption.
+2. The system shall follow safety standards defined by the health management system. The system shall use end-to-end encryption.
 3. The system application shall use PEP 8 style guide for python code.
 
 ## Software system attributes
