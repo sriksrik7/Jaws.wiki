@@ -1,4 +1,3 @@
-![](https://github.com/sriksrik7/Jaws/blob/main/images/SystemContext.png)
 # Overview
 
 Our solution will allow users to subscribe to alerts of their choosing through a standard web-based application. The front-end, email subscription component of our application will lean heavily on out-of-the-box, SaaS-level solutions; namely WordPress and a popular email subscription WordPress plugin that has yet to be specifically selected. Our solution will send updates to the subscribed users through the use of a backend Python service that handles the ingestion of shark data, as well as the scheduling and generation of alert emails. This service will leverage an external API (most likely the Gmail API) to handle the submission out of outbound emails.
@@ -23,11 +22,12 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 # Solution Design
 
 ## System Context view
-[[/images/SystemContext.png]]
+![](https://github.com/sriksrik7/Jaws/blob/main/images/SystemContext.png)
 ## Level 2 - Container view
-![Level2Container](images/Level2_Container.png "Level2Container")
+https://github.com/sriksrik7/Jaws/blob/main/images/Level2_Container.png
 ## Level 3 - Container view
-<img src="images/Level3Context.jpg">
+https://github.com/sriksrik7/Jaws/blob/main/images/Level3Context.jpg
+## Level 4 - Container view
 
 # Non-functional requirements
 ## Performance Requirements
