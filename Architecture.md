@@ -22,7 +22,7 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 # Solution Design
 
 ## System Context view
-[[images/SystemContext.png]]
+https://github.com/sriksrik7/Jaws/blob/be4b29ee0f6d7d45d3f174fb7ade815a54cccd08/images/SystemContext.png
 ## Level 2 - Container view
 ![Level2Container](images/Level2_Container.png "Level2Container")
 ## Level 3 - Container view
