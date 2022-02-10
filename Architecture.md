@@ -27,6 +27,7 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 ![Level2Container](images/Level2_Container.png "Level2Container")
 ## Level 3 - Container view
 ![Level3Container](images/Level3Context.jpg "Level3Container")
+[[/images/Level3Context.jpg|ALT TEXT]]
 
 # Non-functional requirements
 ## Performance Requirements
