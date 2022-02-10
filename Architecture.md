@@ -5,19 +5,19 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 # Technology Stack
 
 ## Backend
-Python (core backend service)
-Python Requests (rest client for API integration)
-Gmail API (submission of outbound emails)
+* Python (core backend service)
+* Python Requests (rest client for API integration)
+* Gmail API (submission of outbound emails)
 ## Front End
 ### Proof of Concept
-Google Forms
+* Google Forms
 ### First Tier Solution
-WordPress (website)
-MailPoet Email WordPress Plugin		
+* WordPress (website)
+* MailPoet Email WordPress Plugin		
 ### Second Tier Solution
-iOS Native Mobile Application   
+* iOS Native Mobile Application   
 ## Hosting
-Google Cloud Platform
+* Google Cloud Platform
 
 # Solution Design
 ## High-level Context view
