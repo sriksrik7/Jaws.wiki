@@ -12,8 +12,8 @@ Gmail API (submission of outbound emails)
 ### Proof of Concept
 Google Forms
 ### First Tier Solution
-Wordpress (website)
-MailPoet Email Wordpress Plugin		
+WordPress (website)
+MailPoet Email WordPress Plugin		
 ### Second Tier Solution
 iOS Native Mobile Application   
 ## Hosting
