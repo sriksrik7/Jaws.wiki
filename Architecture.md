@@ -20,39 +20,46 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 * Google Cloud Platform
 
 # Solution Design
+
 ## High-level Context view
+
 ## Container view
+
 # Non-functional requirements
 ## Performance Requirements
 1. The system shall allow 100 simultaneous users.
-2. The system shall store 100,000 user information
+2. The system shall store 100,000 user information.
 3. 95% of the update shall be processed in less than 1 sec.
 4. The system should be able to keep a database for all user data.
 5. The system should be easy to use/user-friendly.
 6. The system data should be displayed in a clear and neat way.
-7. The website shall be capable to handle 100000 users without affecting the performance of the system
+7. The website shall be capable to handle 100000 users without affecting the performance of the system.
  
 ## Logical database requirements
-1. The system shall store user information in the system for the last five year
-2. The system allows the individual user to see his data any time after login
-3. The size of the software shall not exceed 10 MB,
-4. The system shall have at least 1GB of hard drive
+1. The system shall store user information in the system for the last five years.
+2. The system allows the individual user to see his data any time after login.
+3. The size of the software shall not exceed 10 MB.
+4. The system shall have at least 1GB of a hard drive.
  
 ## Standards compliance
-1. The system shall display the shark information graphically
-2. The system shall follow safety standards defined by the health management system. The system shall use end to end encryption
-3. The system application shall use PEP 8 style guide for python code
+1. The system shall display the shark information graphically.
+2. The system shall follow safety standards defined by the health management system. The system shall use end to end encryption.
+3. The system application shall use PEP 8 style guide for python code.
 
 ## Software system attributes
+
 ### Reliability
-1. The system shall not fail No more than 5 experimental runs out of 1000
+1. The system shall not fail No more than 5 experimental runs out of 1000.
+
 ### Availability
-1. The system shall available 99% of the time
+1. The system shall available 99% of the time.
+
 ### Security
 1. The system shall lock a user’s account after four consecutive unsuccessful log-in attempts within a period of five minutes.
 2. The user should be notified via email about the security breach.
+
 ### Portability
-1. The system shall be portable with various web browsers
+1. The system shall be portable with various web browsers.
 
 ## Organizing the specific requirements
 1. Users of the system shall identify themselves using their user ID and password.
