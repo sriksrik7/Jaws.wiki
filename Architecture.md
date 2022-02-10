@@ -46,3 +46,5 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 
 
 # Assumptions
+
+A few assumptions that we have about this project are as follows: We are assuming that the data we will be gaining access to the shark database based on which we will be making our predictions on sharks' movement. Along with that we also assume that the data for the future of the shark movement will also be available in the same way. To manage such huge data we hope that we are able to have a free cloud hosting service and since this is a nonprofit application we hope that the users' demand do not exceed  our “Free tier” of cloud service
