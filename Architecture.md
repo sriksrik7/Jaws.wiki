@@ -22,7 +22,7 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 # Solution Design
 
 ## System Context view
-![SystemContext](images/SystemContext.png "SystemContext")
+[[images/SystemContext.png]]
 ## Level 2 - Container view
 ![Level2Container](images/Level2_Container.png "Level2Container")
 ## Level 3 - Container view
