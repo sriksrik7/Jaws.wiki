@@ -1,4 +1,7 @@
 # Overview
+
+Our solution will allow users to subscribe to alerts of their choosing through a standard web-based application. The front-end, email subscription component of our application will lean heavily on out-of-the-box, SaaS-level solutions; namely WordPress and a popular email subscription WordPress plugin that has yet to be specifically selected. Our solution will send updates to the subscribed users through the use of a backend Python service that handles the ingestion of shark data, as well as the scheduling and generation of alert emails. This service will leverage an external API (most likely the Gmail API) to handle the submission out of outbound emails.
+
 # Technology Stack
 ## Languages
 ## Tools
