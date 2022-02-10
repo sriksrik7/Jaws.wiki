@@ -22,7 +22,7 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 # Solution Design
 
 ## System Context view
-https://github.com/sriksrik7/Jaws/blob/be4b29ee0f6d7d45d3f174fb7ade815a54cccd08/images/SystemContext.png
+[[/images/SystemContext.png]]
 ## Level 2 - Container view
 ![Level2Container](images/Level2_Container.png "Level2Container")
 ## Level 3 - Container view
@@ -73,5 +73,5 @@ https://github.com/sriksrik7/Jaws/blob/be4b29ee0f6d7d45d3f174fb7ade815a54cccd08/
 A few assumptions that we have about this project are as follows: 
 * we will be gaining access to the shark database based on which we will be making our predictions on sharks' movement. 
 * To manage such huge data we hope that we are able to have a free cloud hosting service and since this is a nonprofit application. 
-* The users' demand do not exceed  our “Free tier” of cloud service.
+* The users' demand do not exceed our “Free tier” of cloud service.
 * in case of no real database access, use like fake data generation.
