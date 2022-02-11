@@ -48,8 +48,9 @@ Our solution will allow users to subscribe to alerts of their choosing through a
  
 ## Standards compliance
 1. The system shall display the shark information graphically.
-2. The system shall follow safety standards defined by the health management system. The system shall use end-to-end encryption.
-3. The system application shall use PEP 8 style guide for python code.
+2. The system shall follow safety standards defined by the health management system.
+3. The system shall use end-to-end encryption.
+4. The system application shall use PEP 8 style guide for python code.
 
 ## Software system attributes
 
@@ -74,6 +75,6 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 
 A few assumptions that we have about this project are as follows: 
 * we will be gaining access to the shark database based on which we will be making our predictions on sharks' movement. 
-* To manage such huge data we hope that we are able to have a free cloud hosting service and since this is a nonprofit application. 
-* The users' demand do not exceed our “Free tier” of cloud service.
-* in case of no real database access, use like fake data generation.
+* To manage such huge data we hope that we are able to have a free cloud hosting service since this is a nonprofit application. 
+* The users' demands do not exceed our “Free tier” of cloud service.
+* In case of no real database access, use fake data generation.
