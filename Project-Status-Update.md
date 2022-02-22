@@ -1,5 +1,5 @@
 # Project Status Update:   Jaws
-## 01 / 5 of Sprint 5
+## 1 / 5 of Sprint 5
 ## Date:  2/24/2022
 ## Major Project Feature Summary:
 
