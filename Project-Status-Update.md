@@ -12,7 +12,7 @@
 - Full CI/CD implementation to AWS 60%
 - Usability testing 0%
 
-## Current Project Status:   _GREEN / AMBER / RED_
+## Current Project Status:   _GREEN / AMBER / RED_ 
 
 Having trouble getting the time module to work.  The API we were depending on is 
 not working as expected.   If we can solve that then we’ll be back on track
@@ -40,16 +40,16 @@ _For each team member, describe what work was done in the past week, how it cont
 * **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
      **Next week:** be able to run one full performance test
 
-* **Anish**: 
+* **Anish**: Working on xxxx.
      **Next week:** 
 
-* **Emay**: 
+* **Emay**: Working on xxxx.
      **Next week:** 
 
-* **Srikanth**: Working Development plan
+* **Srikanth**: Working Development plan.
      **Next week:** 
 
-* **Tim**: 
+* **Tim**: Working on xxxx.
      **Next week:** 
 
 
