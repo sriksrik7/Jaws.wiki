@@ -37,10 +37,10 @@ Next week we are planning to have an approach for displaying static shark data a
      **Next week:** after completion of planning and Environment update, will work collecting shark images and help with unit testing.  
 
 * **Srikanth**: Working on the development plan.
-     **Next week:** Planning to take up tasks for CI/CD setup for our Jaws Project.
+     **Next week:** Will complete the development plan and assist in API data interface.
 
-* **Tim**: Have feature branch in progress that covers the bulk of the shark data format and the random shark data generator. 
-     **Next week:** Will complete shark data format, random shark data generator and have supporting unit tests that clearly demonstrate the functionality. 
+* **Tim**: Have a feature branch in progress that covers the bulk of the shark data format and the random shark data generator. 
+     **Next week:** Will complete shark data format, random shark data generator, and have supporting unit tests that clearly demonstrate the functionality. 
 
 
 ## Past week team activities:
