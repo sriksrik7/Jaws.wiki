@@ -34,7 +34,7 @@ Next week we are planning to have an approach for displaying static shark data a
      **Next week:** 
 
 * **Emay**: Working on development or testing environment.
-     **Next week:** 
+     **Next week:** after completion of planning and Environment update, will work collecting shark images and help with unit testing.  
 
 * **Srikanth**: Working on the development plan.
      **Next week:** Planning to take up tasks for CI/CD setup for our Jaws Project.
