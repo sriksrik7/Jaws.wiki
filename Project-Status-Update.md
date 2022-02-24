@@ -4,66 +4,54 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Getting the time module 50%
-- Time reporting dashboard 40%
-- Prediction Module 15%
-- Performance testing 0%
-- Integration of authentication with platform 10%
-- Full CI/CD implementation to AWS 60%
-- Usability testing 0%
+- Front end mobile application 0%
+- Back end shark data processing 0%
+- Random shark data generation 0%
+- Integration of mobile app with back end support 0%
+- Full CI/CD implementation 0%
+- Testing 0%
 
-## Current Project Status:   _GREEN / AMBER / RED_ 
+## Current Project Status:  _GREEN
 
-Having trouble getting the time module to work.  The API we were depending on is 
-not working as expected.   If we can solve that then we’ll be back on track
+* Working in progress for front-end mobile App UI skeleton.
+* Working in progress for backend random shark data generator.
+* Working in progress for development and test environment setup.
+* Partially updated the wiki page for the software development plan.
 
 
 ## Team Status Summary:
-We are making good progress in figuring out how to blah blah blah.  We are having 
-trouble deploying the app using the automated tool that we planned to use.    This 
-week Chai will be trying to resolve those issues. 
+
+So far we are making good progress for sprint 1 tasks.
+Going forward we would have more data to show in status.
 
 ## Team Goals for the upcoming week: 
 
-We want to resolve the technical issue with the deployment tool.  Other than that our 
-main goal is to finish the get the time feature.  
-
-
+Next week we are planning to have an approach for displaying static shark data along with CI/CD setup 
  
 ## Individual Team Member Status:
-_For each team member, describe what work was done in the past week, how it contributed to which feature, any learnings this past week, and what is your planned activities for the upcoming week_
 
-* **Frank**: Worked on Building out the automated test pipeline, contributing to the CI/CD feature.  Becoming more familiar with some of the DevOps tooling. 
-     **Next week:** compete for the testing pipeline 
-
-
-* **Chai**: Worked on setting up the performance testing tool framework, contributing to the performance testing feature.  Learned how to install this tool on a server in AWS.
-     **Next week:** be able to run one full performance test
-
-* **Anish**: Working on xxxx.
+* **Anish**: Working on Mobile App UI skeleton.
      **Next week:** 
 
-* **Emay**: Working on xxxx.
+* **Emay**: Working on development or testing environment.
      **Next week:** 
 
-* **Srikanth**: Working Development plan.
-     **Next week:** 
+* **Srikanth**: Working on the development plan.
+     **Next week:** Planning to take up tasks for CI/CD setup for our Jaws Project.
 
-* **Tim**: Working on xxxx.
+* **Tim**: Working on random shark sighting generator.
      **Next week:** 
 
 
 ## Past week team activities:
 
-Description of activities in the past week and who was involved
-
-* Working group meeting 2/22/2022 All, except Chai
-* Pair programming on the reporting dashboard API 2/12, 2/13 Frank & Chai
+* Had 2 meeting sessions to discuss the planning and the approach to implement the works items for sprint 1.
 
 ## Team Project Decisions:
 
-_Include any decisions that were made that change the project vision, scope, requirements, or architecture.  Also include the rationale for decision_
-* Increased scope to include usability testing of the front-end GUI.  We realized that this was crucial to make sure that ...
+* Team decided to have an architectural change for the user interface as a mobile app instead of a web application.
+* We realized this would increase our scope of a learning experience for mobile applications. 
 
 ## Other Comments:
+
 No other comments
