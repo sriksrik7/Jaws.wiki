@@ -4,9 +4,9 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Front end mobile application 0%
-- Back end shark data processing 75%
-- Random shark data generation 75%
+- Front end mobile application 5%
+- Back end shark data processing 5%
+- Random shark data generation 5%
 - Integration of mobile app with back end support 0%
 - Full CI/CD implementation 0%
 - Testing 0%
@@ -31,7 +31,7 @@ Next week we are planning to have an approach for displaying static shark data a
 ## Individual Team Member Status:
 
 * **Anish**: Working on Mobile App UI skeleton.
-     **Next week:** 
+     **Next week:** UI and API data interface
 
 * **Emay**: Working on development or testing environment.
      **Next week:** after completion of planning and Environment update, will work collecting shark images and help with unit testing.  
