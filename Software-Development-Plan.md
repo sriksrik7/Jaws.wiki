@@ -3,6 +3,8 @@ The purpose of this development plan is to ensure conceptual integrity throughou
 
 The following activity diagram shows the graphical workflow of the development process:
 
+![](https://github.com/sriksrik7/Jaws/blob/main/images/DevelopmentWorkFlow.png)
+
 # Entry Criteria
 
 ## Step 1: Plan work items or issues for the Sprint milestones
