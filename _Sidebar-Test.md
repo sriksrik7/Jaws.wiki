@@ -1,0 +1,10 @@
+Development/Test Environment: 
+> IDE – Pycharm
+> Language: Python 3.7 
+> Required additional Python packages:
+> > 1.	Names
+> > 2.	Numpy
+> > 3.	Global_land_mask
+
+> Test:
+> > Python - unittest
