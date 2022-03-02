@@ -10,6 +10,9 @@
 - Determine the time of day sharks are least likely to appear.
 - Show user farthest & nearest shark sighting within their radius.
 - Alert user in which direction most sharks sightings have occurred (north/south/east/west).
+- Display different types of shark’s spotted on the selected location.
+- On Request Display information's on type of sharks reported around north America. 
+
 
 # Technical Details
 - The app will be a standard iOS application.
