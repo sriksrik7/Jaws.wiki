@@ -11,3 +11,6 @@
 > > > Python - unittest
 
 ## > FrontEnd
+> > ### IDE: Xcode Version 13.2.1
+> > ### Language: swift
+> > ### Test: Manual verification on simulator. 
