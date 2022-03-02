@@ -1,5 +1,5 @@
 
 *Project Status:*
 
-1. "Sprint-1 Mid Week Status":https://github.com/sriksrik7/Jaws/wiki/_Sidebar-Sprint-1-Mid-Week-Status
-2. "Sprint-1 Status":https://github.com/sriksrik7/Jaws/wiki/_Sidebar-Sprint-1-Status 
+1. "Sprint-1 Mid Week Status":https://github.com/sriksrik7/Jaws/wiki/Sprint-1-Mid-Week-Status
+2. "Sprint-1 Status":https://github.com/sriksrik7/Jaws/wiki/Sprint-1-Status 
