@@ -6,7 +6,7 @@
 **Major Project Feature % completed to date**
 - Front end mobile application 15%
 - Back end shark data processing 20%
-- Random shark data generation 20%
+- Random shark data generation 100%
 - Integration of mobile app with back end support 0%
 - Full CI/CD implementation 0%
 - Testing 5%
