@@ -4,19 +4,19 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Front end mobile application 5%
-- Back end shark data processing 5%
-- Random shark data generation 5%
+- Front end mobile application 15%
+- Back end shark data processing 20%
+- Random shark data generation 20%
 - Integration of mobile app with back end support 0%
 - Full CI/CD implementation 0%
-- Testing 0%
+- Testing 5%
 
 ## Current Project Status:  _GREEN
 
-* Working in progress for front-end mobile App UI skeleton.
-* Working in progress for backend random shark data generator.
-* Working in progress for development and test environment setup.
-* Partially updated the wiki page for the software development plan.
+* Completed the front-end base mobile App UI skeleton.
+* Completed the backend random shark data generator.
+* Updated the development and test environment setup on the wiki page.
+* Updated the wiki page for the software development plan.
 
 
 ## Team Status Summary:
