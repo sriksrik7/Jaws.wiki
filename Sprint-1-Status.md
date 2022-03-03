@@ -21,37 +21,40 @@
 
 ## Team Status Summary:
 
-So far we are making good progress for sprint 1 tasks.
-Going forward we would have more data to show in status.
+We can claim this sprint is successful.
+We need to have a better collaboration in accomplishing the tasks in a timely manner.
 
 ## Team Goals for the upcoming week: 
 
-Next week we are planning to have an approach for displaying static shark data along with CI/CD setup 
+Sprint 2 planning is done as per schedule.
+We are going to work on milestone 2.
  
 ## Individual Team Member Status:
 
-* **Anish**: Working on Mobile App UI skeleton.
+* **Anish**: Work on Mobile App displaying static shark data.
      **Next week:** UI and API data interface
 
-* **Emay**: Working on development or testing environment.
-     **Next week:** after completion of planning and Environment update, will work collecting shark images and help with unit testing.  
+* **Emay**: Work on collecting shark images and help with unit testing.
+     **Next week:** Revisit requirements and milestones accordingly to update the plan. 
 
-* **Srikanth**: Working on the development plan.
-     **Next week:** Will complete the development plan and assist in API data interface.
+* **Srikanth**: Work on CI/CD setup.
+     **Next week:** Revisit requirements and architecture. Involve in front-end app skeletons tasks.
 
-* **Tim**: Have a feature branch in progress that covers the bulk of the shark data format and the random shark data generator. 
-     **Next week:** Will complete shark data format, random shark data generator, and have supporting unit tests that clearly demonstrate the functionality. 
+* **Tim**: Work on exposing shark data via shark data services (issue #8). 
+     **Next week:** Revisit requirements and architecture. Support with front-end integration task.
 
 
 ## Past week team activities:
 
-* Had 2 meeting sessions to discuss the planning and the approach to implement the works items for sprint 1.
+* Completed sprint 1 successfully, retrospective for sprint 1 is done. 
+* Planning for Sprint 2 is complete.
 
 ## Team Project Decisions:
 
-* Team decided to have an architectural change for the user interface as a mobile app instead of a web application.
-* We realized this would increase our scope of a learning experience for mobile applications. 
-
+* Team decided to perform the integration of front-end with back-end as early as possible.
+* No changes in architecture.
+* Planning to update architecture diagrams based on new learnings.
+ 
 ## Other Comments:
 
-We are yet to complete the Dev/test environment, -code is not GitHub yet(not verified) 
+Need to deploy the front-end environment.
