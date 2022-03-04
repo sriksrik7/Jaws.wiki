@@ -22,13 +22,7 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 # Solution Design
 
 ## System Context view
-![](https://github.com/sriksrik7/Jaws/blob/main/images/Level1_System_Context.png)
-## Level 2 - Container view
-![](https://github.com/sriksrik7/Jaws/blob/main/images/Level2_Container.png)
-## Level 3 - Container view
-![](https://github.com/sriksrik7/Jaws/blob/main/images/Level3_Container.png)
-## Level 4 - Code view
-![](https://github.com/sriksrik7/Jaws/blob/main/images/Level4_Code.png)
+![Revised Architecture Diagram](https://user-images.githubusercontent.com/16419387/156677732-986bbfae-365e-4bb5-b69e-63e3f0966cd8.jpg)
 
 # Non-functional requirements
 ## Performance Requirements
