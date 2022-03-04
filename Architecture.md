@@ -22,7 +22,8 @@ Our solution will allow users to subscribe to alerts of their choosing through a
 # Solution Design
 
 ## System Context view
-![Revised Architecture Diagram](https://user-images.githubusercontent.com/16419387/156677732-986bbfae-365e-4bb5-b69e-63e3f0966cd8.jpg)
+![Revised Architecture Diagram](https://user-images.githubusercontent.com/16419387/156678333-6588efd4-746e-4c9d-9ca7-22523551303a.jpg)
+
 
 # Non-functional requirements
 ## Performance Requirements
