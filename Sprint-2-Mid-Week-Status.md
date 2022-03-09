@@ -21,7 +21,7 @@
    4. Test Plan is in finalization stage
    5. CI integration in progress
 
-No know roadblocks, but still need to define the scope change.
+No known roadblocks, but still need to define the scope change.
 
 ## Team Status Summary:
 
