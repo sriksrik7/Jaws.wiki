@@ -1,6 +1,6 @@
-# Sprint-2 Midweek Status:   Jaws
+# Sprint-2 Mid Week Status:   Jaws
 ## 2 / 5 of Sprint 5
-## Date:  3/02/2022
+## Date:  3/09/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -37,7 +37,7 @@ We are going to work on milestone 2.
 * **Emay**: Work on collecting shark images and help with unit testing.
      **Next week:** Revisit requirements and milestones accordingly to update the plan. 
 
-* **Srikanth**: Work on CI/CD setup.
+* **Srikanth**: At the verge of completing the CI/CD setup.
      **Next week:** Revisit requirements and architecture. Involve in front-end app skeletons tasks.
 
 * **Tim**: Work on exposing shark data via shark data services (issue #8). 
