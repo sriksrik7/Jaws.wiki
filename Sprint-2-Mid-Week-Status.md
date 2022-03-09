@@ -4,7 +4,7 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Front end mobile application 15%
+- Front end mobile application 25%
 - Back end shark data processing 20%
 - Random shark data generation 100%
 - Integration of mobile app with back end support 0%
@@ -33,7 +33,7 @@ Get the features planned in Sprint#2 to completed and Plan for new/changes in Sp
  
 ## Individual Team Member Status:
 
-* **Anish**: Work on Mobile App displaying static shark data.
+* **Anish**: Static shark data mapping to UI map.
      **Next week:** UI and API data interface
 
 * **Emay**: Working on the Software Verification Plan(issue#20).
