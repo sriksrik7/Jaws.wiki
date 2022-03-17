@@ -1,6 +1,6 @@
 # Sprint-2 Status:   Jaws
 ## 2 / 5 of Sprint 5
-## Date:  3/23/2022
+## Date:  3/24/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
@@ -19,7 +19,7 @@
    2. we are working on adjusting the goal, real shark data or shark attack data ?
    3. Back round work is in progress for the scope change.
    4. Test Plan is in finalization stage
-   5. CI integration in progress
+   5. CI integration is complete for back-end software.
 
 No known roadblocks, but still need to define the scope change.
 
