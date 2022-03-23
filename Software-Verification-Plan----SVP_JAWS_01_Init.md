@@ -196,9 +196,10 @@ Travis CI does the continuous automation test and update the results on the fron
 * 5.11.1	Objective is to find problems through controlled introduction before 
 * 5.11.2	Test is performed on Backend and Front end (Mobile) application separately.
 # 6.0	Environment Requirements:
- 	Defined in Development/Test Environment: 
+ 	Defined in Development/Test Environment:[Environment ](https://github.com/sriksrik7/Jaws/wiki/Development-Test-Environment:)
 # 7.0	Testing Progress:
 Progress is determined by comparing the actual test execution vs the original plan. Here No of test Planned vs Executed vs Passed would be plotted over the time in s curve to determine the progress. 
+
  These are the below shipping criteria assumed, 
 Reliability:
 * a.	<= 2 failures per day expected in operation
@@ -206,12 +207,16 @@ Reliability:
 * b.	>= 100% tests executed
 * c.	>=98% tests passed
 * d.	<= 2 open defects
+
 Indicators from all these dimensions also need to be considered before the system is ready to be released:
+
 * a.	System stability/reliability/availability
 * b.	Defect volume
 * c.	Outstanding critical problems
 * d.	Feedback from early customer programs
+
 Metric helps to determine when the software is expected to be delivered based on the criteria defined.
+
 # 8.0	Schedules:
 This program is designed to follow agile process, so the design and test will start at the same time, but the system test development environment need to be completed before proceeding to write the test, here each phase is considered to complete only if all the finding are addressed. 
 Dry Run and Formal tests are separated before the delivery all the system test must be executed in the final software with all the Dryrun fixes before delivery.
@@ -220,6 +225,8 @@ Overall plan layout is in Github for JAWS repository.
 * 9.1	Lead Software Developer
 * 9.2	Lead Software Tester
 * 9.3	Project Lead
-* 9.4	Program Manger 
+* 9.4	Program Manger
+ 
 *After the internal approval the customer team must agree on the plan too
+
 * 9.5	Customer representative (Professor)
