@@ -109,6 +109,7 @@ Agile development method used here as development and unit/integration test are 
 * * 4.9.6.1	JMeter
 * 4.9.7	Code coverage
 * * 4.9.7.1	 Coverage.py
+* * 4.9.7.2	 Xcode inbuilt coverage option
 * 4.9.8	Database Testing
 * * 4.9.8.1	TestingWhiz
 * 4.9.9	Static analysis
@@ -172,7 +173,7 @@ A formal review of a work product by peers with the purpose of detecting defects
 ## 5.7	Reliability testing:
 * 5.7.1	Mean time between failures during a specific period of time.
 ## 5.8	System testing:
-1. 5.8.1	Test cases are written from the functional/system requirements focused on the system behavior, done at the Blackbox or system level with no visibility to code 
+* 5.8.1	Test cases are written from the functional/system requirements focused on the system behavior, done at the Blackbox or system level with no visibility to code 
 * 5.8.2	Ensure all requirements map to test cases
 * 5.8.3	Use equivalence classes to cut down on the number of tests
 * 5.8.4	Generate a test case for distinct types of output of the program
