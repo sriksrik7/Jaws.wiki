@@ -57,9 +57,9 @@ Sprint #3 planning is complete, the plan is to work on the assigned stories.
 ## Team Project Decisions:
 
 * Team decided to perform the integration of front-end with back-end as early as possible.
-* Planning to update architecture diagrams based on new learnings.
+* Update architecture diagrams.
  
 ## Other Comments:
-
+Need to understand Travis CI (integration issues wile adding new library's )
 Planned to use Xcode front-end testing.
 Yet reorganize the Folder structure for the overall project.
