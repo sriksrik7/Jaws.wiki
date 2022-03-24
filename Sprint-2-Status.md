@@ -52,7 +52,7 @@ Sprint #3 planning is complete, the plan is to work on the assigned stories.
 ## Past week team activities:
 
 * Completed sprint#2. 
-* Scope change initiated.
+* Addressed scope change for shark data services.
 
 ## Team Project Decisions:
 
@@ -61,5 +61,5 @@ Sprint #3 planning is complete, the plan is to work on the assigned stories.
  
 ## Other Comments:
 
-Need to evaluate front end testing tools and integration.
-Reorganize the Folder structure for overall project.
+Planned to use Xcode front-end testing.
+Yet reorganize the Folder structure for the overall project.
