@@ -54,7 +54,7 @@ Increase team collaboration on required areas.
 
 ## Past week team activities:
 
-* Completed sprint#2 -Successfully as planned. 
+* Completed sprint#2 - Successfully as planned. 
 * Completed all planning Documents
 * CI integration for Back-end 
 * Static data display - Front-end
@@ -64,7 +64,7 @@ Increase team collaboration on required areas.
 
 * Team decided to perform the integration of front-end with back-end as early as possible - high priority!- Delayed.
 * Update architecture diagrams.
-* increase communication and get the setup ready.
+* Increase communication and get the setup ready.
  
 ## Other Comments:
 * Reorganize the Folder structure for the overall project - Still in progress.
