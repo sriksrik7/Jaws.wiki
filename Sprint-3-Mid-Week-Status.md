@@ -4,13 +4,13 @@
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
-- Front end mobile application 35%
-- Back end shark data processing 35%
+- Front end mobile application 40%
+- Back end shark data processing 45%
 - Random shark data generation 100% - Out of scope
 - Integration of mobile app with back end support 0%
 - Plan Documents 95%
-- Full CI/CD implementation 45%
-- Testing 5%
+- Full CI/CD implementation 50%
+- Testing 10%
 
 ## Current Project Status:  _AMBER
 
@@ -18,31 +18,33 @@
    1. Backend deployment on AWS is complete.
    2. UI updated to accept user preferred location.
    3. Xcode unit test work is in progress.
-   4. working Code coverage for both front and back-end software.
+   4. Working Code coverage for both front and back-end software.
 
 * Roadblocks:
-Yet to start application integration with back-end data. 
+Yet to start application integration with back-end data.
+Xcode support from team - we need to work on this
 
 ## Team Status Summary:
 
-Started Sprint 3, Team is working on all assigned tasks.
+Started Sprint 3, Team is working on all assigned tasks individullay but need more interaction to get initial setup going.
 
 ## Team Goals for the upcoming week: 
 
-Completed all Sprint #3's planned tasks.
+Complete all Sprint #3's planned tasks.
+Increase team collaboration on required areas.
  
 ## Individual Team Member Status:
 
 * **Anish**: Completed Static shark data mapping to UI map.
      **Next week:** Update UI to accept user preferred location and share the same to the back end. 
 
-* **Emay**: The Software Verification Plan(issue#20) is complete.
+* **Emay**: Continuing on coverage setup. working through the issues.
      **Next week:** Revisit requirements and milestones accordingly to update the plan.
-                    Will be working on code coverage for both front and back-end software. 
+                    Finish the coverage setup. 
 
-* **Srikanth**: Completed the CI/CD setup(issue#13).
+* **Srikanth**: Working on Xcode unit testing for front-end software. Verifying/checking the deployment of Front end.
      **Next week:** Revisit requirements and architecture. Involve in front-end app skeletons tasks.
-                    Will be working on Xcode unit testing for front-end software.
+                    Complete Xcode unit-test setup for front-end and get the Front end deployed sucessuflly.
 
 * **Tim**: Backend deployment on AWS will be completed tonight.
            Wrapping up pipeline configuration.
@@ -52,15 +54,17 @@ Completed all Sprint #3's planned tasks.
 
 ## Past week team activities:
 
-* Completed sprint#2. 
-* Addressed scope change for shark data services.
+* Completed sprint#2 -Successfully as planned. 
+* Completed all planning Documents
+* CI integration for Back-end 
+* Static data display - Front-end
+* Completed exposing the shark data via shark data services - Back-end
 
 ## Team Project Decisions:
 
-* Team decided to perform the integration of front-end with back-end as early as possible.
+* Team decided to perform the integration of front-end with back-end as early as possible - high priority!- Delayed.
 * Update architecture diagrams.
+* increase communication and get the setup ready.
  
 ## Other Comments:
-* Need to understand Travis CI (integration issues while adding new library's )
-* Planned to use Xcode front-end testing.
-* Yet reorganize the Folder structure for the overall project.
+* Reorganize the Folder structure for the overall project - Still in progress.
