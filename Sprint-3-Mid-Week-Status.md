@@ -15,21 +15,21 @@
 ## Current Project Status:  _AMBER
 
 * Work in Progress:
-   1. Front-end static shark data display is complete.
-   2. Scope changed from sighting to shark attack data.
-   3. Test Plan is complete.
-   4. CI integration is complete for back-end software.
+   1. Backend deployment on AWS is complete.
+   2. UI updated to accept user preferred location.
+   3. Xcode unit test work is in progress.
+   4. working Code coverage for both front and back-end software.
 
 * Roadblocks:
-Application integration with back-end data is a work in progress. 
+Yet to start application integration with back-end data. 
 
 ## Team Status Summary:
 
-Sprint 2 is complete, all stories are expected to be closed on time.
+Started Sprint 3, Team is working on all assigned tasks.
 
 ## Team Goals for the upcoming week: 
 
-Sprint #3 planning is complete, the plan is to work on the assigned stories.
+Completed all Sprint #3's planned tasks.
  
 ## Individual Team Member Status:
 
