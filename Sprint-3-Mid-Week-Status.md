@@ -56,8 +56,8 @@ Increase team collaboration on required areas.
 
 * Completed sprint#2 - Successfully as planned. 
 * Completed all planning Documents
-* CI integration for Back-end (pivoted to AWS in order to leverage more sophisticated build pipeline tools and less ambiguous free tier resources)
-* Front end research on API integration best practices
+* CI integration for Back-end 
+* Static data display - Front-end
 * Completed exposing the shark data via shark data services - Back-end
 
 ## Team Project Decisions:
