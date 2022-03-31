@@ -35,8 +35,8 @@ Increase team collaboration on required areas.
  
 ## Individual Team Member Status:
 
-* **Anish**: Completed Static shark data mapping to UI map.
-     **Next week:** Update UI to accept user preferred location and share the same to the back end. 
+* **Anish**: Researching API integration best practices for iOS mobile applications
+     **Next week:** Will begin integrating with newly deployed backend web service.
 
 * **Emay**: Continuing on coverage setup. working through the issues.
      **Next week:** Revisit requirements and milestones accordingly to update the plan.
@@ -47,9 +47,9 @@ Increase team collaboration on required areas.
                     Complete Xcode unit-test setup for front-end and get the Front end deployed sucessuflly.
 
 * **Tim**: Backend deployment on AWS will be completed tonight.
-           Wrapping up pipeline configuration.
-     **Next week:** Revisit requirements and architecture. Support with front-end integration task.
-                    Will be working on cloud deployment.
+           Wrapping up automated build pipeline and AWS network configurations.
+     **Next week:** Revisit requirements and architecture. Support with front-end integration task. Enhance API endpoints available on backend service. 
+                    
 
 
 ## Past week team activities:
