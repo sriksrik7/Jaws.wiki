@@ -2,12 +2,12 @@
 
 ## Front End Functionalities:
 
-- Allow users to receive shark alerts.
-- Allow users to view information about sharks.
-- Show user farthest & nearest shark sighting within their radius.
+- Allow users to receive shark sightings.
+- Allow users to view information about shark sightings.
+- Show users the farthest & nearest shark sighting within their radius.
 - Alert user in which direction most sharks sightings have occurred (north/south/east/west).
-- Display different types of sharks spotted on the selected location.
-- On Request Display information's on type of sharks reported around North America. 
+- Display different types of sharks spotted at the selected location.
+- On Request Display information's on the type of sharks reported around North America. 
 
 ## Back End Functionalities:
 
