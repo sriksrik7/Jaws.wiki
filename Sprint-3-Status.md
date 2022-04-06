@@ -15,10 +15,10 @@
 ## Current Project Status:  _AMBER
 
 * Work in Progress:
-   1. Backend deployment on AWS is complete.
-   2. UI updated to accept user preferred location.
-   3. Xcode unit test work is in progress.
-   4. Working Code coverage for both front and back-end software.
+   1. AWS CI/CD pipeline fully integrated with main branch on github repo
+   2. Back end endpoint that exposes shark sightings within radius of gps location provided by user  
+   3. XCode Unit test framework setup completed 
+   4. Integration work is in progress
 
 * Roadblocks:
 Yet to start application integration with back-end data.
@@ -46,9 +46,8 @@ Increase team collaboration on required areas.
      **Next week:** Revisit requirements and architecture. Involve in front-end app skeletons tasks.
                     Complete Xcode unit-test setup for front-end and get the Front end deployed sucessuflly.
 
-* **Tim**: Resolved issue with new file structure and travis.yml CI build. 
+* **Tim**: Resolved issue with new file structure and travis.yml CI build. Ensured consistent availability of back end service to 
                     
-
 
 ## Past week team activities:
 
