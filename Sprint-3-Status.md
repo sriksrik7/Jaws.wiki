@@ -5,12 +5,12 @@
 
 **Major Project Feature % completed to date**
 - Front end mobile application 40%
-- Back end shark data processing 45%
+- Back end shark data processing 75%
 - Random shark data generation 100% - Out of scope
 - Integration of mobile app with back end support 0%
 - Plan Documents 95%
-- Full CI/CD implementation 50%
-- Testing 10%
+- Full CI/CD implementation 90%
+- Testing 70%
 
 ## Current Project Status:  _AMBER
 
@@ -26,7 +26,7 @@ Xcode support from team - we need to work on this
 
 ## Team Status Summary:
 
-Started Sprint 3, Team is working on all assigned tasks individullay but need more interaction to get initial setup going.
+The integration work, 
 
 ## Team Goals for the upcoming week: 
 
@@ -46,9 +46,7 @@ Increase team collaboration on required areas.
      **Next week:** Revisit requirements and architecture. Involve in front-end app skeletons tasks.
                     Complete Xcode unit-test setup for front-end and get the Front end deployed sucessuflly.
 
-* **Tim**: Backend deployment on AWS will be completed tonight.
-           Wrapping up automated build pipeline and AWS network configurations.
-     **Next week:** Revisit requirements and architecture. Support with front-end integration task. Enhance API endpoints available on backend service. 
+* **Tim**: Resolved issue with new file structure and travis.yml CI build. 
                     
 
 
