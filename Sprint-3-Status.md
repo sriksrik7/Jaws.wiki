@@ -62,4 +62,4 @@ Increased team collaboration on required areas.
 * Increase communication and get integration done.
  
 ## Other Comments:
-* Reorganize the Folder structure for the overall project - Still in progress.
+* Reorganize the Folder structure for the overall project and update requirements/architecture documentation - Still in progress.
