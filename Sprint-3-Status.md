@@ -39,18 +39,18 @@ Increased team collaboration on required areas.
 
 * **Emay**: Completed coverage setup.
      **Next week:** Revisit requirements, milestones and update the plan.
-                    work with front end UI development.
+                    work with front-end UI development.
 
-* **Srikanth**: Completed Xcode unit testing for front-end software. Verified the deployment of Front end.
+* **Srikanth**: Completed Xcode unit testing set up for front-end software. Verified the deployment of Front end.
      **Next week:** Revisit requirements and architecture. Involve in front-end app skeletons tasks.
 
-* **Tim**: Resolved issue with new file structure and travis.yml CI build. Ensured consistent availability of back end service to support on going integration work. Designed, developed and implemented new endpoint that offer sharks sightings within radius of gps coordinates provided by user. Reviewed scope and requirements documentation.
+* **Tim**: Resolved issue with new file structure and travis.yml CI build. Ensured consistent availability of back end service to support on going integration work. Designed, developed and implemented new endpoint that offer sharks sightings within radius of GPS coordinates provided by user. Reviewed scope and requirements documentation.
                     
 
 ## Past week team activities:
 
 * Completed sprint#3 - Partially as planned. 
-   1. AWS CI/CD pipeline fully integrated with main branch on github repo
+   1. AWS CI/CD pipeline fully integrated with the main branch on GitHub repo
    2. Back end endpoint that exposes shark sightings within radius of gps location provided by user.  
    3. XCode Unit test framework setup completed 
    4. Working Code coverage for both front and back-end software.
