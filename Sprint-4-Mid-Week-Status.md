@@ -21,53 +21,41 @@
    4. CI integration for code coverage is in progress.
    5. Clean up the folders to align with folder structure.
 
-AWS CI/CD pipeline fully integrated with main branch on github repo.
-Back end endpoint that exposes shark sightings within radius of gps location provided by user.
-XCode Unit test framework setup completed.
-Integration work is in progress.
-UI update to accept user preferred location in progress.
-Working Code coverage for both front and back-end software.
 
 * Roadblocks:
-Integration work is in progress.
+Integration work- yet get it working.
 
 ## Team Status Summary:
 
-Started Sprint 4, Team is working on all assigned tasks.
+Sprint 4, Team is working on all assigned tasks and carry over story from previous sprint#3.
 
 ## Team Goals for the upcoming week: 
 
 Complete all Sprint #4's planned tasks.
-Focus on integration work.
+Focus and prioriites integration work.
  
 ## Individual Team Member Status:
 
-* **Anish**: TBD
-     **Next week:** TBD
-
-* **Emay**: TBD
-     **Next week:** TBD
-* **Srikanth**: TBD
-     **Next week:** TBD
-
+* **Anish**: Integration integration integration.
+     **Next week:** formalize frontend after integration.
+* **Emay**: Working on CI integration part for the coverage
+     **Next week:** Revisit/cleanup the requirements, architecture and other documentations.
+* **Srikanth**: Folder Cleanup and restructure.
+     **Next week:** support integration and other cleanup activities.
 * **Tim**: Completed development and deployment of AWS API that includes filtering by gps location, variable mile radius. Resolved cloud deployment issues and implemented API caching layer.
      **Next week:** Revisit requirements and architecture. Support with front-end integration task. Work on analytics. 
                     
 
-
 ## Past week team activities:
 
-* Completed sprint #4 - Successfully as planned. 
-* Completed all planning Documents
-* CI integration for Back-end 
-* Static data display - Front-end
-* Completed exposing the shark data via shark data services - Back-end
+* Completed sprint #3 - carrying over Font-end activities to Sprint#4.
+* Completed development and deployment of AWS API that includes filtering by gps location, variable mile radius. Resolved cloud deployment issues and implemented API caching layer.
 
 ## Team Project Decisions:
 
-* Team decided to perform the integration of front-end with back-end as early as possible - high priority!- Delayed.
+* Team decided to perform the integration of front-end with back-end as early as possible - high priority!- Delayed- Delayed again!!
 * Update architecture diagrams.
-* Increase communication and get the setup ready.
+* Increase full team communication for priority task and get the setup ready.
  
 ## Other Comments:
 * Reorganize the Folder structure for the overall project - Still in progress.
