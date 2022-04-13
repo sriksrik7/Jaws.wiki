@@ -31,8 +31,8 @@ Sprint 4, Team is working on all assigned tasks and carry over story from previo
 
 ## Team Goals for the upcoming week: 
 
-Complete Sprint #3's planned tasks.
-Focused on integration work.
+Complete carry over Sprint #3's planned tasks with the focus on integration work.
+Work on Sprint#4 task as planned.
  
 ## Individual Team Member Status:
 
