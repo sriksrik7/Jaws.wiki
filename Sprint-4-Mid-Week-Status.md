@@ -23,7 +23,7 @@
 
 
 * Roadblocks:
-Integration work- yet get it working.
+Integration work- yet to get it working.
 
 ## Team Status Summary:
 
@@ -31,8 +31,8 @@ Sprint 4, Team is working on all assigned tasks and carry over story from previo
 
 ## Team Goals for the upcoming week: 
 
-Complete all Sprint #4's planned tasks.
-Focus and prioriites integration work.
+Complete Sprint #3's planned tasks.
+Focused on integration work.
  
 ## Individual Team Member Status:
 
