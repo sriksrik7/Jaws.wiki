@@ -1,25 +1,32 @@
 # Sprint-4 Mid Week Status:   Jaws
 ## 4 / 5 of Sprint 5
-## Date:  04/12/2022
+## Date:  04/14/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
 - Front end mobile application 40%
-- Back end shark data processing 45%
+- Back end shark data processing 85%
 - Random shark data generation 100% - Out of scope
-- Integration of mobile app with back end support 0%
+- Integration of mobile app with back end support 20%
 - Plan Documents 95%
-- Full CI/CD implementation 50%
-- Testing 10%
+- Full CI/CD implementation 90%
+- Testing 80%
 
-## Current Project Status:  _AMBER
+## Current Project Status:  _RED
 
 * Work in Progress:
    1. Backend deployment on AWS is complete.
-   2. UI updated to accept user preferred location.
-   3. Xcode unit test work is in progress.
-   4. Working Code coverage for both front and back-end software.
-   5. Implemented basic caching on API layer to save on compute cost. 
+   2. UI update to accept user preferred location is in progress.
+   3. Implemented basic caching on the API layer to save on compute cost. 
+   4. CI integration for code coverage is in progress.
+   5. Clean up the folders to align with folder structure.
+
+AWS CI/CD pipeline fully integrated with main branch on github repo.
+Back end endpoint that exposes shark sightings within radius of gps location provided by user.
+XCode Unit test framework setup completed.
+Integration work is in progress.
+UI update to accept user preferred location in progress.
+Working Code coverage for both front and back-end software.
 
 * Roadblocks:
 Integration work is in progress.
