@@ -19,6 +19,7 @@
    2. UI updated to accept user preferred location.
    3. Xcode unit test work is in progress.
    4. Working Code coverage for both front and back-end software.
+   5. Implemented basic caching on API layer to save on compute cost. 
 
 * Roadblocks:
 Integration work is in progress.
@@ -42,8 +43,8 @@ Focus on integration work.
 * **Srikanth**: TBD
      **Next week:** TBD
 
-* **Tim**: Completed development and deployment of AWS API that includes filtering by gps location, variable mile radius. Resolved Issues
-     **Next week:** Revisit requirements and architecture. Support with front-end integration task. Enhance API endpoints available on backend service. 
+* **Tim**: Completed development and deployment of AWS API that includes filtering by gps location, variable mile radius. Resolved cloud deployment issues and implemented API caching layer.
+     **Next week:** Revisit requirements and architecture. Support with front-end integration task. Work on analytics. 
                     
 
 
