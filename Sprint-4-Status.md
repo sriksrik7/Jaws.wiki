@@ -1,44 +1,45 @@
 # Sprint 4 Status: Jaws
 ## 4 / 5 of Sprint 5
-## Date:  04/14/2022
+## Date:  04/21/2022
 ## Major Project Feature Summary:
 
 **Major Project Feature % completed to date**
 - Front end mobile application 40%
-- Back end shark data processing 85%
+- Back end shark data processing 95%
 - Random shark data generation 100% - Out of scope
 - Integration of mobile app with back end support 20%
 - Plan Documents 95%
-- Full CI/CD implementation 90%
-- Testing 80%
+- Full CI/CD implementation 95%
+- Testing 90%
 
 ## Current Project Status:  _RED
 
 * Work in Progress:
-   1. As a team, we participated in a mock demonstration of our development process. During this process, we did some much needed cleaning up of our repository folder structure and removed unused files. 
+   1. As a team, we participated in a mock demonstration of our development process. During this process, we did some much-needed cleaning up of our repository folder structure and removed unused files. 
 
 * Roadblocks:
-Integration work- yet to get it working.
+Integration work - yet to get it working.
+The project was impacted highly due to unplanned circumstances like Covid.
 
 ## Team Status Summary:
 
-Sprint 4, Team is working on all assigned tasks and carry over story from previous sprint#3.
+Sprint 4, Team is working on all assigned tasks and carrying over a story from previous sprint#3.
 
 ## Team Goals for the upcoming week: 
 
-Complete carry over Sprint #3's planned tasks with the focus on integration work.
+Priority - Complete carry over Sprint #3's planned tasks with the focus on integration work.
 Work on Sprint#4 task as planned.
  
 ## Individual Team Member Status:
 
-* **Anish**: Integration integration integration.
-     **Next week:** formalize frontend after integration.
-* **Emay**: Working on CI integration part for the coverage
-     **Next week:** Revisit/cleanup the requirements, architecture and other documentations.
-* **Srikanth**: Folder Cleanup and restructure.
-     **Next week:** support integration and other cleanup activities.
-* **Tim**: Completed development and deployment of AWS API that includes filtering by gps location, variable mile radius. Resolved cloud deployment issues and implemented API caching layer.
-     **Next week:** Revisit requirements and architecture. Support with front-end integration task. Work on analytics. 
+* **Anish**: Continue with front-end integration.
+     **Next week:** Finalize front-end integration before sprint#5 closure.
+* **Emay**: Completed CI integration part for the coverage using Coverall.
+     **Next week:** Revisit/cleanup the requirements, architecture, and other documentation.
+* **Srikanth**: Restructured the project folders.
+     **Next week:**  Explore the get request option for integration. Support integration and other cleanup activities.
+* **Tim**: Ensured continuous availability of backend API for integration. Adjusted billing configuration to ensure minimal costs and enablement of auto-billing. 
+     **Next week:**  Began final architectural review for end of semester presentation. Began working on the shark analytics endpoint. Revisit architecture. Support with front-end integration task. Work on analytics. 
                     
 
 ## Past week team activities:
