@@ -44,14 +44,16 @@ Work on Sprint#4 task as planned.
 
 ## Past week team activities:
 
-* Completed sprint #3 - carrying over Font-end activities to Sprint#4.
-* Completed development and deployment of AWS API that includes filtering by gps location, variable mile radius. Resolved cloud deployment issues and implemented API caching layer.
+* Carrying over Font-end integration activities to Sprint#4.
+* Completed CI integration part for the coverage using Coverall
+* Ensured continuous availability of backend API for integration. 
+* Adjusted billing configuration to ensure minimal costs and enablement of auto-billing.
 
 ## Team Project Decisions:
 
 * Team decided to perform the integration of front-end with back-end as early as possible - high priority!- Delayed- Delayed again!!
 * Update architecture diagrams.
-* Increase full team communication for priority task and get the setup ready.
+* Improve team communication on priority task.
  
 ## Other Comments:
 * Reorganize the Folder structure for the overall project - Still in progress.
