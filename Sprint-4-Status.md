@@ -38,8 +38,8 @@ Work on Sprint#4 task as planned.
      **Next week:** Revisit/cleanup the requirements, architecture, and other documentation.
 * **Srikanth**: Restructured the project folders.
      **Next week:**  Explore the get request option for integration. Support integration and other cleanup activities.
-* **Tim**: Ensured continuous availability of backend API for integration. Adjusted billing configuration to ensure minimal costs and enablement of auto-billing. 
-     **Next week:**  Began final architectural review for end of semester presentation. Began working on the shark analytics endpoint. Revisit architecture. Support with front-end integration task. Work on analytics. 
+* **Tim**: Ensured continuous availability of backend API for integration. Adjusted billing configuration to ensure minimal costs and enablement of auto-billing. Final architectural review for end of semester presentation is in progress.
+     **Next week:** Deliver completed shark analytics endpoint. Finalize architecture documentation. Support with front-end integration task. Work on analytics. 
                     
 
 ## Past week team activities:
