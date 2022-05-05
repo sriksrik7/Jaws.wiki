@@ -3,6 +3,12 @@ Problem: Shark attack data is difficult to access and students and researchers d
 
 Our app acts as a learning tool that enables users to easily explore and query raw, historical shark attack data in additional to basic analytics that sit atop that data. It also enables users to expand their marine wildlife knowledge by viewing basic information about different types of sharks.
 
+## Features
+- View historical shark attack data
+- View images of sharks based on type
+- View education information on sharks based on type
+- Retrieve historical shark attack data based on gps location and mile radius
+- Retrieve shark attack statistics based on gps location and mile radius
 
 ## Roles
 
