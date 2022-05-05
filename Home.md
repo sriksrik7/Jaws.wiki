@@ -1,5 +1,8 @@
 ## Project Overview
-This project monitors the shark attack database and alerts a user based on their location preferences. This application enables the users to register and set up shark alerts. The registered users get a notification if a shark is attack is reported near the users' preferred location. This application also gives us a history of all the shark attacks that have happened in the past in the location that the user enters. This project also helps us to create awareness about Sharks. As Apex predators, Sharks also play an important role in the ecosystem by maintaining the species below them in the food chain and serving as an indicator for ocean health. We would also be adding information on different species of Sharks for the users to gain knowledge about sharks.
+Problem: Shark attack data is difficult to access and students and researchers do not have adequate access to learning tools that cover sharks and, more specifically, shark attack data.
+
+Our app acts as a learning tool that enables users to easily explore and query raw, historical shark attack data in additional to basic analytics that sit atop that data. It also enables users to expand their marine wildlife knowledge by viewing basic information about different types of sharks.
+
 
 ## Roles
 
